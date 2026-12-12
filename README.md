@@ -22,11 +22,11 @@ A university database project covering the full path from design to application:
 
 ### ER Diagram
 
-![ER Diagram](database/er-diagram.svg)
+![ER Diagram](project db elhosany/Database +ER Diagram+ralational schema+DDL/ER Diagram project collage.svg)
 
 ### Relational Schema
 
-![Relational Schema](database/relational-schema.svg)
+![Relational Schema](project db elhosany/Database +ER Diagram+ralational schema+DDL/ralational schema.svg)
 
 ## Tech Stack
 
