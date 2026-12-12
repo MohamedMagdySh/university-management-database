@@ -1,4 +1,4 @@
-# University Management Database 🎓
+# University Management Database 
 
 A university database project covering the full path from design to application: ER diagram, relational schema, SQL implementation and a Python GUI.
 
